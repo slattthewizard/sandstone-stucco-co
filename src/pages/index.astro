@@ -23,7 +23,7 @@ import Layout from '../layouts/Layout.astro';
 
 <!-- HERO -->
 <section style="position:relative;min-height:560px;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;">
-  <img src="/images/hero-panorama.webp" alt="Calgary landscape" width="2000" height="950" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;" loading="eager" fetchpriority="high">
+  <img src="/images/hero-panorama.webp" srcset="/images/hero-panorama-800.webp 800w, /images/hero-panorama.webp 2000w" sizes="100vw" alt="Calgary landscape" width="2000" height="950" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;" loading="eager" fetchpriority="high">
   <div style="position:absolute;inset:0;background:linear-gradient(180deg, rgba(42,37,33,0.55) 0%, rgba(42,37,33,0.25) 55%, rgba(42,37,33,0.45) 100%);"></div>
   <div style="position:relative;max-width:880px;padding:96px 24px 130px;">
     <span style="display:inline-block;margin-bottom:18px;padding:7px 18px;border-radius:0;font-family:'Oswald',sans-serif;font-size:12px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;background:rgba(255,255,255,0.14);color:#fff;border:1px solid rgba(255,255,255,0.35);backdrop-filter:blur(3px);">Independent contractors · Calgary</span>
@@ -42,7 +42,7 @@ import Layout from '../layouts/Layout.astro';
   <div class="intro-grid" style="max-width:1120px;margin:0 auto;display:grid;grid-template-columns:0.9fr 1.1fr;gap:64px;align-items:center;">
     <div style="position:relative;">
       <div style="border-radius:18px;overflow:hidden;box-shadow:0 24px 56px rgba(42,37,33,0.22);aspect-ratio:1/1;">
-        <img src="/images/about.webp" alt="Hawk and trowel with stucco mix beside a patched wall in a Calgary-area suburb" width="1024" height="1024" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy">
+        <img src="/images/about.webp" srcset="/images/about-800.webp 800w, /images/about.webp 1600w" sizes="(max-width: 900px) 100vw, 600px" alt="Hawk and trowel with stucco mix beside a patched wall in a Calgary-area suburb" width="1024" height="1024" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy">
       </div>
       <div style="position:absolute;bottom:-18px;right:-14px;background:#A4491F;color:#fff;border-radius:14px;padding:14px 22px;box-shadow:0 10px 26px rgba(47,163,77,0.4);">
         <p style="font-family:'Oswald',sans-serif;font-size:20px;font-weight:700;margin:0;line-height:1;">Hail & woodpecker</p>
@@ -68,35 +68,35 @@ import Layout from '../layouts/Layout.astro';
     <h2 class="section-heading" style="font-size:clamp(26px,3.4vw,40px);margin:0 0 40px;">What is happening to your stucco wall?</h2>
     <div class="tile-grid" style="display:grid;grid-template-columns:repeat(4,1fr);gap:22px;">
       <a href="/blog/hail-damage-stucco-calgary/" style="display:flex;flex-direction:column;background:#fff;border-radius:16px;overflow:hidden;text-decoration:none;box-shadow:0 4px 16px rgba(42,37,33,0.1);">
-        <img src="/images/tile-1.webp" alt="Close view of a stucco wall marked by hail impacts" width="700" height="560" style="width:100%;aspect-ratio:1.25/1;object-fit:cover;display:block;" loading="lazy">
+        <img src="/images/tile-1.webp" srcset="/images/tile-1-800.webp 800w, /images/tile-1.webp 1600w" sizes="(max-width: 900px) 100vw, 600px" alt="Close view of a stucco wall marked by hail impacts" width="700" height="560" style="width:100%;aspect-ratio:1.25/1;object-fit:cover;display:block;" loading="lazy">
         <span style="font-family:'Oswald',sans-serif;font-size:14.5px;font-weight:700;color:#2A2521;padding:14px 12px;">Hail dents and cracks</span>
       </a>
       <a href="/blog/woodpecker-damage-stucco-calgary/" style="display:flex;flex-direction:column;background:#fff;border-radius:16px;overflow:hidden;text-decoration:none;box-shadow:0 4px 16px rgba(42,37,33,0.1);">
-        <img src="/images/tile-2.webp" alt="Hole drilled by a northern flicker in a stucco wall" width="700" height="560" style="width:100%;aspect-ratio:1.25/1;object-fit:cover;display:block;" loading="lazy">
+        <img src="/images/tile-2.webp" srcset="/images/tile-2-800.webp 800w, /images/tile-2.webp 1600w" sizes="(max-width: 900px) 100vw, 600px" alt="Hole drilled by a northern flicker in a stucco wall" width="700" height="560" style="width:100%;aspect-ratio:1.25/1;object-fit:cover;display:block;" loading="lazy">
         <span style="font-family:'Oswald',sans-serif;font-size:14.5px;font-weight:700;color:#2A2521;padding:14px 12px;">Flicker holes in the wall</span>
       </a>
       <a href="/stucco-repair-calgary/" style="display:flex;flex-direction:column;background:#fff;border-radius:16px;overflow:hidden;text-decoration:none;box-shadow:0 4px 16px rgba(42,37,33,0.1);">
-        <img src="/images/tile-3.webp" alt="Crack running from the corner of a window in a stucco wall" width="700" height="560" style="width:100%;aspect-ratio:1.25/1;object-fit:cover;display:block;" loading="lazy">
+        <img src="/images/tile-3.webp" srcset="/images/tile-3-800.webp 800w, /images/tile-3.webp 1600w" sizes="(max-width: 900px) 100vw, 600px" alt="Crack running from the corner of a window in a stucco wall" width="700" height="560" style="width:100%;aspect-ratio:1.25/1;object-fit:cover;display:block;" loading="lazy">
         <span style="font-family:'Oswald',sans-serif;font-size:14.5px;font-weight:700;color:#2A2521;padding:14px 12px;">Cracks that may be more than cosmetic</span>
       </a>
       <a href="/re-stucco-calgary/" style="display:flex;flex-direction:column;background:#fff;border-radius:16px;overflow:hidden;text-decoration:none;box-shadow:0 4px 16px rgba(42,37,33,0.1);">
-        <img src="/images/tile-4.webp" alt="Stained and bulging stucco near the base of a wall" width="700" height="560" style="width:100%;aspect-ratio:1.25/1;object-fit:cover;display:block;" loading="lazy">
+        <img src="/images/tile-4.webp" srcset="/images/tile-4-800.webp 800w, /images/tile-4.webp 1600w" sizes="(max-width: 900px) 100vw, 600px" alt="Stained and bulging stucco near the base of a wall" width="700" height="560" style="width:100%;aspect-ratio:1.25/1;object-fit:cover;display:block;" loading="lazy">
         <span style="font-family:'Oswald',sans-serif;font-size:14.5px;font-weight:700;color:#2A2521;padding:14px 12px;">Moisture behind the stucco</span>
       </a>
       <a href="/stucco-repair-calgary/" style="display:flex;flex-direction:column;background:#fff;border-radius:16px;overflow:hidden;text-decoration:none;box-shadow:0 4px 16px rgba(42,37,33,0.1);">
-        <img src="/images/service-1.webp" alt="Stucco patch being blended into an existing wall finish" width="700" height="560" style="width:100%;aspect-ratio:1.25/1;object-fit:cover;display:block;" loading="lazy">
+        <img src="/images/service-1.webp" srcset="/images/service-1-800.webp 800w, /images/service-1.webp 1600w" sizes="(max-width: 900px) 100vw, 600px" alt="Stucco patch being blended into an existing wall finish" width="700" height="560" style="width:100%;aspect-ratio:1.25/1;object-fit:cover;display:block;" loading="lazy">
         <span style="font-family:'Oswald',sans-serif;font-size:14.5px;font-weight:700;color:#2A2521;padding:14px 12px;">Stucco repair and crack patching</span>
       </a>
       <a href="/parging-calgary/" style="display:flex;flex-direction:column;background:#fff;border-radius:16px;overflow:hidden;text-decoration:none;box-shadow:0 4px 16px rgba(42,37,33,0.1);">
-        <img src="/images/service-2.webp" alt="Cracked parging along the base of a house wall" width="700" height="560" style="width:100%;aspect-ratio:1.25/1;object-fit:cover;display:block;" loading="lazy">
+        <img src="/images/service-2.webp" srcset="/images/service-2-800.webp 800w, /images/service-2.webp 1600w" sizes="(max-width: 900px) 100vw, 600px" alt="Cracked parging along the base of a house wall" width="700" height="560" style="width:100%;aspect-ratio:1.25/1;object-fit:cover;display:block;" loading="lazy">
         <span style="font-family:'Oswald',sans-serif;font-size:14.5px;font-weight:700;color:#2A2521;padding:14px 12px;">Parging that is cracking or flaking</span>
       </a>
       <a href="/hail-woodpecker-stucco-damage/" style="display:flex;flex-direction:column;background:#fff;border-radius:16px;overflow:hidden;text-decoration:none;box-shadow:0 4px 16px rgba(42,37,33,0.1);">
-        <img src="/images/service-3.webp" alt="Repaired stucco wall after hail and flicker damage" width="700" height="560" style="width:100%;aspect-ratio:1.25/1;object-fit:cover;display:block;" loading="lazy">
+        <img src="/images/service-3.webp" srcset="/images/service-3-800.webp 800w, /images/service-3.webp 1600w" sizes="(max-width: 900px) 100vw, 600px" alt="Repaired stucco wall after hail and flicker damage" width="700" height="560" style="width:100%;aspect-ratio:1.25/1;object-fit:cover;display:block;" loading="lazy">
         <span style="font-family:'Oswald',sans-serif;font-size:14.5px;font-weight:700;color:#2A2521;padding:14px 12px;">Hail and flicker damage repair</span>
       </a>
       <a href="/re-stucco-calgary/" style="display:flex;flex-direction:column;background:#fff;border-radius:16px;overflow:hidden;text-decoration:none;box-shadow:0 4px 16px rgba(42,37,33,0.1);">
-        <img src="/images/service-4.webp" alt="Calgary house with a weathered stucco finish" width="700" height="560" style="width:100%;aspect-ratio:1.25/1;object-fit:cover;display:block;" loading="lazy">
+        <img src="/images/service-4.webp" srcset="/images/service-4-800.webp 800w, /images/service-4.webp 1600w" sizes="(max-width: 900px) 100vw, 600px" alt="Calgary house with a weathered stucco finish" width="700" height="560" style="width:100%;aspect-ratio:1.25/1;object-fit:cover;display:block;" loading="lazy">
         <span style="font-family:'Oswald',sans-serif;font-size:14.5px;font-weight:700;color:#2A2521;padding:14px 12px;">Tired, patchy walls: recoat or re-stucco</span>
       </a>
     </div>
@@ -270,7 +270,7 @@ import Layout from '../layouts/Layout.astro';
 
 <!-- CONTACT -->
 <section id="contact" style="position:relative;padding:90px 24px;overflow:hidden;">
-  <img src="/images/city-1.webp" alt="" width="1600" height="900" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;" loading="lazy" aria-hidden="true">
+  <img src="/images/city-1.webp" srcset="/images/city-1-800.webp 800w, /images/city-1.webp 1600w" sizes="(max-width: 900px) 100vw, 600px" alt="" width="1600" height="900" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;" loading="lazy" aria-hidden="true">
   <div style="position:absolute;inset:0;background:linear-gradient(135deg, rgba(42,37,33,0.92) 0%, rgba(122,90,50,0.88) 100%);"></div>
   <div class="contact-grid" style="position:relative;max-width:1020px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start;">
     <div>
