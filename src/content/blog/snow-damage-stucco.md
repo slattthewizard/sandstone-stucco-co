@@ -102,14 +102,13 @@ If hail or another insured event may be involved, the City of Calgary advises co
 
 ## What repair costs, and when it can be done
 
-Calgary firms publish their own prices, and none of them is a Calgary average. Here are four published lines, all from Calgary Parging, which states its prices before GST (5%) and bases them on more than 1,360 written estimates.
+Calgary firms publish their own prices, and none of them is a Calgary average. Here are three published lines, all from Calgary Parging, which states its prices before GST (5%) and bases them on more than 1,360 written estimates.
 
 | Calgary Parging, May 2026 | Published range, before GST |
 |---|---|
 | Bulge repair (above garage, walls) | $1,450 to $3,000 |
 | Parging recoat, one side of the house | $975 to $1,700 |
 | Parging recoat, full perimeter | $2,350 to $4,000 |
-| Parging recoat with waterproofing | $1,650 to $3,800 |
 
 The firm also says water-damaged sheathing or board must be replaced first, adding $575 to $2,300 or more. Those lines are one firm's published ranges, and another contractor may price differently. For how the pieces add up, see our [stucco repair cost guide](/stucco-repair-cost-calgary/).
 
