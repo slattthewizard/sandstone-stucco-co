@@ -106,7 +106,8 @@
   },
   {
     "draft": "drafts/three-coat-stucco-2026-11-23.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-11T07:23:17.684486Z"
   },
   {
     "draft": "drafts/stucco-hail-resistance-2026-11-23.md",
